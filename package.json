@@ -1,0 +1,33 @@
+{
+  "name": "todo-mern-app",
+  "version": "1.0.0",
+  "description": "todo",
+  "license": "ISC",
+  "author": "roshaan",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "nodemon server.js"
+  },
+  "nodemonConfig": {
+    "watch": [
+      "server.js",
+      ".env"
+    ],
+    "ext": "js,json,env",
+    "ignore": [
+      "node_modules",
+      "8080;"
+    ]
+  },
+  "dependencies": {
+    "colors": "^1.4.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.5.0",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.14"
+  }
+}
